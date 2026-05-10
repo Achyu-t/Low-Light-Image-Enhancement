@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Low Light Image Enhancement</title>
+    <link rel="stylesheet" href="/static/Style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hybrid Deep Learning Framework</h1>
+    <p>Low Light Image Enhancement & Super-Resolution</p>
+</header>
+
+<main>
+
+    <!-- Upload Section -->
+    <section class="upload-box">
+        <h2>Upload Low Light Image</h2>
+        <input type="file" id="upload" accept="image/*">
+        <button onclick="loadImage()">Upload</button>
+    </section>
+
+    <!-- Image Section -->
+    <section class="image-section">
+        <div class="card">
+            <h3>Original Image</h3>
+            <img id="originalImg">
+        </div>
+
+        <div class="card image-container">
+            <div class="output-header">
+                <h3>Enhanced Image</h3>
+
+                <!-- 🔽 HIDDEN INITIALLY -->
+                <button 
+                    class="download-btn" 
+                    id="downloadBtn" 
+                    onclick="downloadImage()">
+                    ⭳
+                </button>
+            </div>
+
+            <div class="loader" id="loader"></div>
+            <img id="enhancedImg">
+        </div>
+    </section>
+
+    <button class="process-btn" onclick="enhanceImage()">Enhance Image</button>
+
+    <!-- History -->
+    <section class="history-section">
+        <h2>Enhancement History</h2>
+        <div id="historyContainer"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Final Year Project | Computer Engineering</p>
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
